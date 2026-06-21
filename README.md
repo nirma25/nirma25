@@ -1,6 +1,6 @@
 Hi there 👋
 
-I’m Nirma Abhayawardhana — a software engineer crafting dependable, scalable solutions with clean code and thoughtful design. I build things that solve real problems, improve user experiences, and leverage AI to make smarter systems.
+I’m Nirma Abhayawardhana, a software engineer crafting dependable, scalable solutions with clean code and thoughtful design. I build things that solve real problems, improve user experiences, and leverage AI to make smarter systems.
 
 🔍 What defines my work
 I focus on:
